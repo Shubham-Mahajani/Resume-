@@ -1,0 +1,199 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+5 0 obj
+<< /Length 6456 >>
+stream
+BT /F2 16 Tf 0.080 0.080 0.080 rg 1 0 0 1 46.00 790.00 Tm (Portfolio Website - Personal Details Checklist) Tj ET
+BT /F1 9.2 Tf 0.350 0.350 0.380 rg 1 0 0 1 46.00 773.00 Tm (Fill in whatever details you have below \(rough notes, bullet points, or links are fine\). We will replace) Tj ET
+BT /F1 9.2 Tf 0.350 0.350 0.380 rg 1 0 0 1 46.00 759.80 Tm (every external link and placeholder with your own local Next.js pages.) Tj ET
+0.090 0.060 0.900 rg 46.00 747.60 503.00 1.50 re f
+0.940 0.950 1.000 rg 46.00 720.60 503.00 20.00 re f
+0.090 0.060 0.900 rg 46.00 720.60 3.50 20.00 re f
+BT /F2 11 Tf 0.080 0.080 0.080 rg 1 0 0 1 56.00 725.60 Tm (1. Global Identity, Header & Live Clock) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 692.60 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 692.60 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 699.60 Tm (Full Name) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 699.60 Tm (Used in top-left header \(e.g., SHUBHAM ...\) and browser tab title.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 671.60 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 671.60 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 678.60 Tm (Tagline / Short Bio) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 678.60 Tm (1-2 sentences for SEO metadata and the main landing page intro.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 650.60 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 650.60 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 657.60 Tm (Clock Timezone & Label) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 657.60 Tm (e.g., Asia/Kolkata + IST \(currently America/Los_Angeles + PST\).) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 616.60 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 616.60 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 636.60 Tm (Contact & Social Links) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 636.60 Tm (Email, LinkedIn, GitHub, X/Twitter, Dribbble/Behance \(any you want) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 623.60 Tm (shown\).) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 582.60 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 582.60 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 602.60 Tm (Resume \(PDF or Page\)) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 602.60 Tm (Share a PDF file to host locally at /resume.pdf, OR share) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 589.60 Tm (Education, Experience & Skills for an in-app /resume page.) Tj ET
+0.940 0.950 1.000 rg 46.00 559.60 503.00 20.00 re f
+0.090 0.060 0.900 rg 46.00 559.60 3.50 20.00 re f
+BT /F2 11 Tf 0.080 0.080 0.080 rg 1 0 0 1 56.00 564.60 Tm (2. Multi-Page Site Structure \(All Local Routes\)) Tj ET
+BT /F1 9.2 Tf 0.250 0.250 0.280 rg 1 0 0 1 46.00 542.60 Tm (Matching Tanuja's site with zero external redirects:) Tj ET
+BT /F1 9.5 Tf 0.250 0.250 0.280 rg 1 0 0 1 56.00 526.40 Tm (- / \(Main Home\): Hero intro + selected projects grid \(linked by Name, Back, and Work\).) Tj ET
+BT /F1 9.5 Tf 0.250 0.250 0.280 rg 1 0 0 1 56.00 509.90 Tm (- /experimental \(Orbital Showcase\): 16-slot rotating ring + custom cursor tooltips.) Tj ET
+BT /F1 9.5 Tf 0.250 0.250 0.280 rg 1 0 0 1 56.00 493.40 Tm (- /about \(About Page\): Portrait, story, experience/education, and tools.) Tj ET
+BT /F1 9.5 Tf 0.250 0.250 0.280 rg 1 0 0 1 56.00 476.90 Tm (- /play \(Side Quests\): Mini-experiments, photography, hobbies \(Menu -> Side Quests\).) Tj ET
+BT /F1 9.5 Tf 0.250 0.250 0.280 rg 1 0 0 1 56.00 460.40 Tm (- /projects/[slug] \(Case Studies\): Individual pages opened when clicking orbital or home cards.) Tj ET
+BT /F1 9.5 Tf 0.250 0.250 0.280 rg 1 0 0 1 56.00 443.90 Tm (- /resume \(or /resume.pdf\): Opened by the bottom-right Resume pill.) Tj ET
+0.940 0.950 1.000 rg 46.00 414.40 503.00 20.00 re f
+0.090 0.060 0.900 rg 46.00 414.40 3.50 20.00 re f
+BT /F2 11 Tf 0.080 0.080 0.080 rg 1 0 0 1 56.00 419.40 Tm (3. Main Home \(/\) & About Page \(/about\)) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 386.40 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 386.40 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 393.40 Tm (Home Hero Headline) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 393.40 Tm (2-4 lines introducing your role, focus, and what you design/build.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 352.40 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 352.40 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 372.40 Tm (Current Status) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 372.40 Tm (e.g., Open to Product Design / Software Engineering roles, or) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 359.40 Tm (current role/school.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 331.40 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 331.40 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 338.40 Tm (About Story) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 338.40 Tm (2-3 short paragraphs: background, craft, interests/travel/hobbies.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 297.40 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 297.40 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 317.40 Tm (Portrait Photo) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 317.40 Tm (Optional image file \(best natural ratio: 1118x1424 or ~4:5) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 304.40 Tm (vertical portrait\).) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 276.40 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 276.40 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 283.40 Tm (Experience & Education) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 283.40 Tm (Company/School, Role/Degree, Dates, and 1-2 key highlights each.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 242.40 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 242.40 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 262.40 Tm (Skills & Tools) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 262.40 Tm (Design tools, programming languages, frameworks, or research) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 249.40 Tm (methods.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 7498 >>
+stream
+0.940 0.950 1.000 rg 46.00 777.00 503.00 20.00 re f
+0.090 0.060 0.900 rg 46.00 777.00 3.50 20.00 re f
+BT /F2 11 Tf 0.080 0.080 0.080 rg 1 0 0 1 56.00 782.00 Tm (4. Orbital Cards \(8 Slots\) & Case Study Pages \(/projects/[slug]\)) Tj ET
+BT /F1 9.2 Tf 0.250 0.250 0.280 rg 1 0 0 1 46.00 760.00 Tm (Provide details for up to 8 cards \(each duplicated 180 deg apart on the ring\):) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 686.80 503.00 67.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 735.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 740.80 Tm (Slot 1 - About / Portrait Card) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 740.80 Tm (Ratio: 1118x1424) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 722.80 Tm (Tooltip Title & Meta: e.g., About | Designing since 2022) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 709.80 Tm (Tooltip Body \(2-3 lines\): Short personal intro shown on hover) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 696.80 Tm (Destination: /about) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 628.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 664.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 669.80 Tm (Slot 2 - Club / Community / Highlight) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 669.80 Tm (Ratio: 1:1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 651.80 Tm (Tooltip Title & Meta: e.g., Organization / Role | 2024-2025) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 638.80 Tm (Tooltip Body: 2-3 lines \(+ phrase to bold\) | Logo/color + optional route) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 570.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 606.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 611.80 Tm (Slot 3 - Project / Research 1) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 611.80 Tm (Ratio: 1:1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 593.80 Tm (Title & Date: ________________________  |  Route: /projects/project-1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 580.80 Tm (Tooltip Body: 2-3 lines \(+ phrase to bold\)  |  Media/color: ____________) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 512.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 548.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 553.80 Tm (Slot 4 - Personal / Travel / Hobby) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 553.80 Tm (Ratio: 1:1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 535.80 Tm (Title & Meta: e.g., Travel / Photography  |  Destination: /about or /play) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 522.80 Tm (Tooltip Body: 2-3 lines \(+ phrase to bold\)) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 454.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 490.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 495.80 Tm (Slot 5 - Project 2 \(AI / Feature\)) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 495.80 Tm (Ratio: 1:1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 477.80 Tm (Title & Date: ________________________  |  Route: /projects/project-2) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 464.80 Tm (Tooltip Body: 2-3 lines \(+ phrase to bold\)  |  Media/color: ____________) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 396.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 432.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 437.80 Tm (Slot 6 - Selected Work / Resume Deck) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 437.80 Tm (Ratio: 4:5) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 419.80 Tm (Title & Meta: e.g., Resume |  Tooltip Body: e.g., click to view.) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 406.80 Tm (Destination: /resume or /resume.pdf) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 338.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 374.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 379.80 Tm (Slot 7 - Project 3 \(Product\)) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 379.80 Tm (Ratio: 1:1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 361.80 Tm (Title & Date: ________________________  |  Route: /projects/project-3) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 348.80 Tm (Tooltip Body: 2-3 lines \(+ phrase to bold\)  |  Media/color: ____________) Tj ET
+0.800 0.800 0.840 RG 0.6 w 46.00 280.80 503.00 54.00 re S
+0.960 0.960 0.980 rg 0.800 0.800 0.840 RG 0.6 w 46.00 316.80 503.00 18.00 re B
+BT /F2 9.2 Tf 0.090 0.060 0.900 rg 1 0 0 1 54.00 321.80 Tm (Slot 8 - Project 4 \(Experimental\)) Tj ET
+BT /F3 8.2 Tf 0.400 0.400 0.450 rg 1 0 0 1 441.00 321.80 Tm (Ratio: 1:1) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 303.80 Tm (Title & Date: ________________________  |  Route: /projects/project-4) Tj ET
+BT /F1 8.8 Tf 0.200 0.200 0.240 rg 1 0 0 1 54.00 290.80 Tm (Tooltip Body: 2-3 lines \(+ phrase to bold\)  |  Media/color: ____________) Tj ET
+0.940 0.950 1.000 rg 46.00 253.80 503.00 20.00 re f
+0.090 0.060 0.900 rg 46.00 253.80 3.50 20.00 re f
+BT /F2 11 Tf 0.080 0.080 0.080 rg 1 0 0 1 56.00 258.80 Tm (5. Content Needed for Each Case Study Page \(/projects/[slug]\)) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 225.80 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 225.80 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 232.80 Tm (Overview & Metadata) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 232.80 Tm (Project Name, Tagline, Role, Timeline, Team Size, Tools/Stack.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 204.80 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 204.80 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 211.80 Tm (Problem & Context) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 211.80 Tm (What problem did you solve and why did it matter?) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 170.80 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 170.80 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 190.80 Tm (Process & Solution) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 190.80 Tm (Key design/engineering decisions, iterations, architecture, or) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 177.80 Tm (research.) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 149.80 165.00 21.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 149.80 338.00 21.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 156.80 Tm (Outcomes & Media) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 156.80 Tm (Metrics, results, live/GitHub links, and screenshots/mockups.) Tj ET
+0.940 0.950 1.000 rg 46.00 126.80 503.00 20.00 re f
+0.090 0.060 0.900 rg 46.00 126.80 3.50 20.00 re f
+BT /F2 11 Tf 0.080 0.080 0.080 rg 1 0 0 1 56.00 131.80 Tm (6. Side Quests / Play Page \(/play\) - Optional) Tj ET
+0.980 0.980 0.990 rg 0.830 0.830 0.850 RG 0.6 w 46.00 85.80 165.00 34.00 re B
+0.830 0.830 0.850 RG 0.6 w 211.00 85.80 338.00 34.00 re S
+BT /F2 9 Tf 0.120 0.120 0.140 rg 1 0 0 1 53.00 105.80 Tm (Experiments / Hobbies) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 105.80 Tm (3-8 small items \(visual experiments, photography, UI sketches\)) Tj ET
+BT /F1 9 Tf 0.380 0.380 0.420 rg 1 0 0 1 219.00 92.80 Tm (with captions & images.) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000222 00000 n 
+0000000285 00000 n 
+0000006793 00000 n 
+0000006939 00000 n 
+0000014489 00000 n 
+0000014635 00000 n 
+trailer
+<< /Size 10 /Root 9 0 R >>
+startxref
+14684
+%%EOF
