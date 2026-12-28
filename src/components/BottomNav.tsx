@@ -102,7 +102,7 @@ export function BottomNav() {
               paddingRight: resumeHovered ? 16 : 24,
             }}
             transition={{ type: "spring", bounce: 0.4, duration: 0.8 }}
-            className="relative flex h-[40px] w-max flex-row items-center justify-start gap-[10px] rounded-none bg-[#252525] pl-[24px] pb-[1px] pt-0"
+            className="relative flex h-[40px] w-max flex-row items-center justify-start gap-[10px] rounded-none bg-[#252525] pl-[24px] pr-[24px] pb-[1px] pt-0"
           >
             <p className="m-0 whitespace-pre font-[family-name:var(--font-geist-mono),monospace] text-[13px] font-medium leading-none tracking-[-0.01em] text-[#f5f5f5]">
               {resume.label}
